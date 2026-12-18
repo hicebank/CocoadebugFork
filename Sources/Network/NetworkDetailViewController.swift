@@ -181,9 +181,7 @@ class NetworkDetailViewController: UITableViewController, MFMailComposeViewContr
     {
         if CocoaDebugSettings.shared.needConvertToDecimal
         {
-            return data?.dataToPrettyPrintDataWithConvertDoubleToDecimal(
-                scale:  CocoaDebugSettings.shared.decimalScale
-            )
+            return data?.dataToPrettyPrintDataWithConvertDoubleToDecimal()
         }
         else
         {
